@@ -1,0 +1,2 @@
+# discordmailbot
+An Discordmail Bot
